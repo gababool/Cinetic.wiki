@@ -1,5 +1,3 @@
-# Requirements
-
 ## Core Functionality
 
 ### Movie Database
